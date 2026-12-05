@@ -12,3 +12,6 @@ public/hls/
 
 # Local secrets
 .env
+
+# その他
+.DS_Store
